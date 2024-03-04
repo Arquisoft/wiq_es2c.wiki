@@ -35,5 +35,5 @@ David: generador de preguntas.
 * [Diseño pantalla Login](https://github.com/Arquisoft/wiq_es2c/issues/45): Ángela y Marina.
 * [Diseño pantalla Registro](https://github.com/Arquisoft/wiq_es2c/issues/44): Ángela y Marina.
 * [Diseño pantalla Partida](https://github.com/Arquisoft/wiq_es2c/issues/46): Ángela y Marina.
-* [Corrección y actualización de la documentación.](https://github.com/Arquisoft/wiq_es2c/issues/48)
+* [Corrección y actualización de la documentación.](https://github.com/Arquisoft/wiq_es2c/issues/48): todos
 
